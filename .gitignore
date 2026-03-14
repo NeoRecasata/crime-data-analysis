@@ -1,0 +1,15 @@
+# Large dataset files
+data/Crime_Data_2010_2017.csv
+data/lapd_crime_dataset_cleaned.csv
+
+# Video files
+*.mp4
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
